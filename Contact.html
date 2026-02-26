@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Contact Us - M&N Consultancy</title>
+    <link rel="icon" type="image/png" href="mnmconsultancylogo.png">
+    <link rel="apple-touch-icon" href="mnmconsultancylogo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mnGold: '#f2b827',
+                        mnNavy: '#242a30',
+                        mnDark: '#1a1d2e',
+                        softGray: '#F4F5F7',
+                        offWhite: '#FAFAFA',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; color: #1a1d2e; top: 0 !important; position: static !important; width: 100%; overflow-x: hidden; }
+        .goog-te-banner-frame.skiptranslate, .goog-te-banner-frame, #goog-gt-tt, .goog-te-balloon-frame, .goog-te-banner, .goog-te-menu-frame, iframe.goog-te-menu-frame { display: none !important; visibility: hidden !important; height: 0 !important; width: 0 !important; opacity: 0 !important; }
+        body { top: 0px !important; }
+        .skiptranslate:not(.lang-toggle) { display: none !important; }
+        #google_translate_element { display: none !important; }
+        .nav-link { position: relative; transition: color 0.3s ease; display: inline-flex; align-items: center; padding-bottom: 4px; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 3px; bottom: 0; left: 0; background-color: #f2b827; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .nav-link.active-link::after { width: 100%; }
+        .dropdown:hover .dropdown-menu { display: block; opacity: 1; visibility: visible; }
+        .dropdown-menu { display: none; opacity: 0; visibility: hidden; position: absolute; left: 50%; transform: translateX(-50%); width: auto; min-width: 1050px; background: white; box-shadow: 0 40px 100px rgba(0,0,0,0.12); border-radius: 0 0 3rem 3rem; padding: 3rem; z-index: 1000; top: 100%; border: 1px solid #f1f1f1; }
+        .mega-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; align-items: start; }
+        .mega-column { display: flex; flex-direction: column; }
+        .mega-section { margin-bottom: 2rem; }
+        .mega-section:last-child { margin-bottom: 0; }
+        .mega-section h4 { font-size: 0.95rem; font-weight: 800; color: #242a30; margin-bottom: 0.7rem; border-left: 4px solid #f2b827; padding-left: 12px; text-transform: uppercase; letter-spacing: 0.5px; line-height: 1.2; }
+        .mega-link { display: block; font-size: 0.8rem; color: #64748b; padding: 4px 0; font-weight: 600; transition: all 0.2s ease; text-decoration: none; line-height: 1.3; }
+        .mega-link:hover { color: #f2b827; padding-left: 6px; }
+        .btn-primary { background-color: #242a30; color: white; transition: all 0.3s ease; }
+        .btn-primary:hover { background-color: #f2b827; color: #242a30; box-shadow: 0 10px 20px rgba(242, 184, 39, 0.25); }
+        .contact-input { width: 100%; padding: 1.25rem 1.5rem; background: #1a1d2e; border: 1px solid #334155; border-radius: 1.5rem; transition: all 0.3s ease; outline: none; font-weight: 500; color: white; }
+        .contact-input:focus { border-color: #f2b827; background: #242a30; box-shadow: 0 0 0 4px rgba(242, 184, 39, 0.1); }
+        .info-card { transition: all 0.3s ease; border: 1px solid #334155; background: #1a1d2e; border-radius: 2rem; }
+        .info-card:hover { border-color: #f2b827; transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .office-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); background: #242a30; border: 1px solid #334155; border-radius: 2.5rem; cursor: pointer; }
+        .office-card:hover, .office-card.active { background: #f2b827 !important; transform: translateY(-8px); box-shadow: 0 20px 40px rgba(242, 184, 39, 0.25); border-color: #f2b827; }
+        .office-card:hover h4, .office-card:hover p, .office-card:hover span, .office-card.active h4, .office-card.active p, .office-card.active span { color: #242a30 !important; }
+        .gold-dash-center { width: 40px; height: 3px; background-color: #f2b827; margin: 8px auto 0; border-radius: 20px; }
+        .map-wrapper { width: 100%; height: 500px; border-radius: 3rem; overflow: hidden; border: 1px solid #334155; box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+        .lang-toggle { display: flex; align-items: center; background: #f4f5f7; padding: 4px; border-radius: 12px; gap: 6px; }
+        .lang-option { padding: 8px 16px; border-radius: 9px; font-size: 14px; font-weight: 800; cursor: pointer; transition: all 0.3s ease; color: #242a30; }
+        .lang-option.active { background: #f2b827; color: #242a30; }
+        .whatsapp-fixed { position: fixed; bottom: 30px; left: 30px; background-color: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 1000; box-shadow: 0 10px 20px rgba(0,0,0,0.1); transition: all 0.3s ease; }
+        .whatsapp-fixed:hover { transform: scale(1.1); }
+        .scroll-top { position: fixed; bottom: 30px; right: 30px; background-color: #f2b827; color: #242a30; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 1000; box-shadow: 0 10px 20px rgba(0,0,0,0.1); transition: all 0.3s ease; cursor: pointer; }
+        .scroll-top:hover { transform: translateY(-5px); }
+        #mobile-menu { display: none; position: fixed; inset: 0; background: white; z-index: 200; flex-direction: column; overflow-y: auto; }
+    </style>
+</head>
+<body class="antialiased">
+    <div id="google_translate_element"></div>
+    <nav class="w-full z-[100] bg-white border-b border-gray-100 sticky top-0 shadow-sm transition-all duration-300">
+        <div class="max-w-[1600px] mx-auto px-6 lg:px-12 h-24 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="Home.html">
+                    <img src="mnmconsultancylogo.png" alt="M&N Consultancy" class="h-14 w-auto">
+                </a>
+            </div>
+            <div class="hidden xl:flex items-center space-x-10 text-[14px] font-bold uppercase tracking-wider text-slate-700 h-full">
+                <div class="h-full flex items-center"><a href="Home.html" class="nav-link hover:text-mnGold">Home</a></div>
+                <div class="h-full flex items-center"><a href="About.html" class="nav-link hover:text-mnGold">About Us</a></div>
+                <div class="h-full flex items-center"><a href="Partners.html" class="nav-link hover:text-mnGold">Partners</a></div>
+                <div class="h-full flex items-center"><a href="Blogs.html" class="nav-link hover:text-mnGold">Blog</a></div>
+                <div class="relative dropdown h-full flex items-center">
+                    <a href="Services.html" class="nav-link hover:text-mnGold flex items-center gap-2 cursor-pointer">
+                        Services <i class="fa-solid fa-chevron-down text-[12px]"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="mega-grid">
+                            <div class="mega-column">
+                                <div class="mega-section">
+                                    <h4>Deals Advisory</h4>
+                                    <a href="Services.html?service=deals&block=corporate-finance" class="mega-link">Corporate Finance</a>
+                                    <a href="Services.html?service=deals&block=deal-advisory" class="mega-link">Deal Advisory</a>
+                                    <a href="Services.html?service=deals&block=valuations" class="mega-link">Valuations & Market Research</a>
+                                    <a href="Services.html?service=deals&block=restructuring" class="mega-link">Restructuring</a>
+                                    <a href="Services.html?service=deals&block=project-infrastructure" class="mega-link">Project Infrastructure</a>
+                                    <a href="Services.html?service=deals&block=real-estate" class="mega-link">Real Estate Advisory</a>
+                                    <a href="Services.html?service=deals&block=ipo" class="mega-link">IPO & Capital Markets</a>
+                                </div>
+                                <div class="mega-section">
+                                    <h4>Technology Advisory</h4>
+                                    <a href="Services.html?service=tech&block=it-consulting" class="mega-link">IT Consulting</a>
+                                    <a href="Services.html?service=tech&block=it-risk" class="mega-link">IT Risk & Assurance</a>
+                                    <a href="Services.html?service=tech&block=enterprise-software" class="mega-link">Enterprise Software Solutions</a>
+                                    <a href="Services.html?service=tech&block=digital-transformation" class="mega-link">Digital Transformation</a>
+                                    <a href="Services.html?service=tech&block=automation" class="mega-link">Business Process Automation</a>
+                                    <a href="Services.html?service=tech&block=cybersecurity" class="mega-link">Infrastructure & Cybersecurity</a>
+                                </div>
+                            </div>
+                            <div class="mega-column">
+                                <div class="mega-section">
+                                    <h4>Business Advisory</h4>
+                                    <a href="Services.html?service=business&block=risk-advisory" class="mega-link">Risk Advisory</a>
+                                    <a href="Services.html?service=business&block=internal-audit" class="mega-link">Internal Audit</a>
+                                    <a href="Services.html?service=business&block=policy-procedure" class="mega-link">Policy & Procedure</a>
+                                    <a href="Services.html?service=business&block=sop" class="mega-link">Standard Operating Procedure</a>
+                                    <a href="Services.html?service=business&block=outsource-staff" class="mega-link">Outsource Staff</a>
+                                    <a href="Services.html?service=business&block=ifrs" class="mega-link">IFRS Standards</a>
+                                    <a href="Services.html?service=business&block=actuarial" class="mega-link">Actuarial Valuation</a>
+                                </div>
+                                <div class="mega-section">
+                                    <h4>Corporate Services</h4>
+                                    <a href="Services.html?service=corporate&block=market-entry" class="mega-link">Market Entry Strategy</a>
+                                    <a href="Services.html?service=corporate&block=entity-formation" class="mega-link">Entity Formation & Licensing</a>
+                                    <a href="Services.html?service=corporate&block=governance" class="mega-link">Corporate Governance</a>
+                                    <a href="Services.html?service=corporate&block=secretarial" class="mega-link">Corporate Secretarial</a>
+                                    <a href="Services.html?service=corporate&block=agreements" class="mega-link">Agreements Advisory</a>
+                                    <a href="Services.html?service=corporate&block=liquidation" class="mega-link">Liquidation</a>
+                                </div>
+                            </div>
+                            <div class="mega-column">
+                                <div class="mega-section">
+                                    <h4>Tax, Zakat & Legal Services</h4>
+                                    <a href="Services.html?service=tax&block=tax-planning" class="mega-link">Tax Planning</a>
+                                    <a href="Services.html?service=tax&block=tax-compliance" class="mega-link">Tax Compliance</a>
+                                    <a href="Services.html?service=tax&block=transaction-tax" class="mega-link">Transaction Tax</a>
+                                    <a href="Services.html?service=tax&block=family-business" class="mega-link">Family Business & Zakat</a>
+                                    <a href="Services.html?service=tax&block=indirect-tax" class="mega-link">Indirect Tax (VAT)</a>
+                                    <a href="Services.html?service=tax&block=tax-tech" class="mega-link">Tax Technology</a>
+                                    <a href="Services.html?service=tax&block=dispute-resolution" class="mega-link">Tax Dispute Resolution</a>
+                                </div>
+                                <div class="mega-section">
+                                    <h4>HR Consulting & Secondment</h4>
+                                    <a href="Services.html?service=hr&block=hr-policy" class="mega-link">Labor Law Compliance</a>
+                                    <a href="Services.html?service=hr&block=talent-secondment" class="mega-link">Talent Secondment</a>
+                                    <a href="Services.html?service=hr&block=perf-mgmt" class="mega-link">Performance Management</a>
+                                    <a href="Services.html?service=hr&block=recruitment" class="mega-link">Recruitment Strategy</a>
+                                    <a href="Services.html?service=hr&block=payroll" class="mega-link">Payroll Administration</a>
+                                    <a href="Services.html?service=hr&block=restructuring" class="mega-link">Workforce Restructuring</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-full flex items-center"><a href="Careers.html" class="nav-link hover:text-mnGold">Careers</a></div>
+                <div class="h-full flex items-center"><a href="Contact.html" class="nav-link text-mnGold font-extrabold active-link">Contact Us</a></div>
+            </div>
+            <div class="flex items-center gap-4 lg:gap-6">
+                <div class="lang-toggle notranslate">
+                    <div id="en-btn" class="lang-option active" onclick="changeLang('en')">EN</div>
+                    <div id="ar-btn" class="lang-option" onclick="changeLang('ar')">AR</div>
+                </div>
+                <a href="RFP.html" class="btn-primary group hidden sm:flex items-center gap-3 px-8 py-4 rounded-2xl font-bold text-[13px] uppercase tracking-widest shadow-lg">
+                    SUBMIT RFP
+                    <i class="fa-solid fa-file-signature group-hover:scale-110 transition-transform text-white text-sm"></i>
+                </a>
+                <button class="xl:hidden text-mnNavy text-2xl p-2" id="mobile-toggle" onclick="toggleMobileMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[200] hidden flex-col overflow-y-auto">
+        <div class="h-24 px-6 flex justify-between items-center border-b border-gray-100">
+            <img src="mnmconsultancylogo.png" alt="M&N" class="h-10">
+            <button class="text-3xl text-mnNavy p-2" onclick="toggleMobileMenu()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="p-8 flex flex-col gap-6 font-bold text-lg text-mnNavy uppercase tracking-widest">
+            <a href="Home.html" onclick="toggleMobileMenu()">Home</a>
+            <a href="About.html" onclick="toggleMobileMenu()">About Us</a>
+            <a href="Partners.html" onclick="toggleMobileMenu()">Partners</a>
+            <a href="Blogs.html" onclick="toggleMobileMenu()">Blog</a>
+            <a href="Services.html" onclick="toggleMobileMenu()">Services</a>
+            <a href="Careers.html" onclick="toggleMobileMenu()">Careers</a>
+            <a href="Contact.html" onclick="toggleMobileMenu()">Contact Us</a>
+            <a href="RFP.html" class="bg-mnNavy text-white py-5 text-center rounded-2xl mt-4">Submit RFP</a>
+        </div>
+    </div>
+
+    <main class="bg-mnDark text-white">
+        <section class="relative h-[530px] flex flex-col justify-center items-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1600" alt="Background" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-mnDark/85 backdrop-blur-sm"></div>
+            </div>
+            <div class="relative z-10 max-w-[1400px] mx-auto px-6 lg:px-12 text-center w-full">
+                <div class="max-w-5xl mx-auto">
+                    <h1 class="text-5xl lg:text-7xl font-[800] text-white mb-6 leading-tight tracking-tight">
+                        Get in <span class="text-mnGold">Touch</span>
+                    </h1>
+                    <div class="w-20 h-1.5 bg-mnGold mx-auto mb-8 rounded-full"></div>
+                    <p class="text-xl text-slate-300 max-w-3xl mx-auto font-medium leading-relaxed">
+                        Email, call, or complete the form to learn how M&N Consultancy can help.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 bg-mnDark px-4 border-b border-white/5">
+            <div class="max-w-[1400px] mx-auto">
+                <div class="text-center mb-16 px-4">
+                    <h2 class="text-4xl lg:text-5xl font-[800] text-white mb-2">Contact <span class="text-mnGold">Form</span></h2>
+                    <div class="gold-dash-center"></div>
+                </div>
+                <div class="bg-mnNavy rounded-[3rem] shadow-2xl overflow-hidden border border-white/5">
+                    <div class="flex flex-col lg:flex-row">
+                        <div class="w-full lg:w-5/12 bg-mnNavy/50 p-10 lg:p-16 flex flex-col justify-center">
+                            <div class="space-y-10">
+                                <div>
+                                    <h3 class="text-2xl font-extrabold text-white mb-8">Contact Information</h3>
+                                    <div class="space-y-5">
+                                        <div class="info-card p-6 flex items-center gap-6">
+                                            <div class="w-14 h-14 bg-mnDark rounded-2xl flex items-center justify-center flex-shrink-0 border border-white/10">
+                                                <i class="fa-solid fa-envelope text-mnGold text-xl"></i>
+                                            </div>
+                                            <div>
+                                                <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Email Us</p>
+                                                <p class="text-white font-bold text-base">info@mnconsultancy.com</p>
+                                            </div>
+                                        </div>
+                                        <div class="info-card p-6 flex items-center gap-6">
+                                            <div class="w-14 h-14 bg-mnDark rounded-2xl flex items-center justify-center flex-shrink-0 border border-white/10">
+                                                <i class="fa-solid fa-phone text-mnGold text-xl"></i>
+                                            </div>
+                                            <div>
+                                                <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Call Us</p>
+                                                <p class="text-white font-bold text-base">+966 11 248 0261</p>
+                                            </div>
+                                        </div>
+                                        <div class="info-card p-6 flex items-center gap-6">
+                                            <div class="w-14 h-14 bg-mnDark rounded-2xl flex items-center justify-center flex-shrink-0 border border-white/10">
+                                                <i class="fa-solid fa-location-dot text-mnGold text-xl"></i>
+                                            </div>
+                                            <div>
+                                                <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Visit Us</p>
+                                                <p class="text-white font-bold text-[12px] leading-tight">Office 31 & 32, Qurtabah Square, Dammam Road, Qurtabah, Riyadh, Saudi Arabia 11576</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full lg:w-7/12 p-10 lg:p-16">
+                            <h3 class="text-3xl font-[800] text-white mb-2">Send us a Message</h3>
+                            <p class="text-slate-400 mb-12 font-medium">Please provide your details and requirements.</p>
+                            <form action="https://formspree.io/f/mvzbrpkj" method="POST" class="space-y-8">
+                                <div class="grid md:grid-cols-2 gap-8">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Full Name</label>
+                                        <input type="text" name="name" required placeholder="Your Name" class="contact-input">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Company Name</label>
+                                        <input type="text" name="company" placeholder="Company" class="contact-input">
+                                    </div>
+                                </div>
+                                <div class="grid md:grid-cols-2 gap-8">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Phone Number</label>
+                                        <input type="tel" name="phone" placeholder="+966 --- --- ---" class="contact-input">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Email Address</label>
+                                        <input type="email" name="email" required placeholder="email@domain.com" class="contact-input">
+                                    </div>
+                                </div>
+                                <div class="grid md:grid-cols-2 gap-8">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Service Category</label>
+                                        <select id="mainService" name="category" class="contact-input appearance-none bg-mnDark" onchange="updateSubServices()">
+                                            <option value="">Select Service</option>
+                                            <option value="deals">Deals Advisory</option>
+                                            <option value="business">Business Advisory</option>
+                                            <option value="tech">Technology Advisory</option>
+                                            <option value="tax">Tax, Zakat & Legal Services</option>
+                                            <option value="corporate">Corporate Services</option>
+                                            <option value="hr">HR Consulting & Secondment</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Specific Area</label>
+                                        <select id="subService" name="specific_area" class="contact-input appearance-none bg-mnDark">
+                                            <option value="">Select Category First</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Message</label>
+                                    <textarea name="message" rows="4" placeholder="Tell us about your requirements..." class="contact-input resize-none"></textarea>
+                                </div>
+                                <button type="submit" class="bg-mnGold text-mnNavy w-full py-6 rounded-2xl font-extrabold text-sm uppercase tracking-widest flex items-center justify-center gap-3 shadow-lg hover:bg-white transition-all">
+                                    Send Message
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 bg-mnDark px-4 border-b border-white/5">
+            <div class="max-w-[1400px] mx-auto text-center">
+                <h2 class="text-4xl lg:text-5xl font-[800] text-white mb-3 px-4">Our Global <span class="text-mnGold">Offices</span></h2>
+                <div class="w-20 h-1.5 bg-mnGold mx-auto mb-16 rounded-full"></div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16 text-left">
+                    <div onclick="updateMap('saudi')" class="office-card p-8 flex flex-col active" id="card-saudi">
+                        <h4 class="text-xl font-extrabold text-white mb-4">Saudi Arabia</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">Office 31 & 32, Qurtabah Square, Dammam Road, Qurtabah, Riyadh 11576</p>
+                        <div class="space-y-1">
+                            <span class="text-white font-bold text-sm block">+966 11 248 0261</span>
+                            <span class="text-white font-bold text-sm block">+966 55 377 1125</span>
+                        </div>
+                    </div>
+                    <div onclick="updateMap('bahrain')" class="office-card p-8 flex flex-col" id="card-bahrain">
+                        <h4 class="text-xl font-extrabold text-white mb-4">Bahrain</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">Office No. 2150, Bldg. 2004, Rd 1526, Block 115, Al Hidd, Manama</p>
+                        <div class="space-y-1">
+                            <span class="text-white font-bold text-sm block">+973 1331 1030</span>
+                        </div>
+                    </div>
+                    <div onclick="updateMap('uk')" class="office-card p-8 flex flex-col" id="card-uk">
+                        <h4 class="text-xl font-extrabold text-white mb-4">United Kingdom</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">1 Canada Square, Canary Wharf, London</p>
+                        <div class="space-y-1">
+                            <span class="text-white font-bold text-sm block">+44 7840 850 894</span>
+                        </div>
+                    </div>
+                    <div onclick="updateMap('canada')" class="office-card p-8 flex flex-col" id="card-canada">
+                        <h4 class="text-xl font-extrabold text-white mb-4">Canada</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">865 Laurelwood drive, Waterloo, Ontario</p>
+                        <div class="space-y-1">
+                            <span class="text-white font-bold text-sm block">+1 403 660 8821</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-wrapper px-2">
+                    <iframe
+                        id="officeMap"
+                        width="100%"
+                        height="100%"
+                        frameborder="0"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.97232252116!2d46.7562853!3d24.8135248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f01f81d1134a7%3A0x63346e200888998a!2sQurtabah%20Square!5e0!3m2!1sen!2ssa!4v1708855000000!5m2!1sen!2ssa"
+                    ></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="rfp-section py-28 px-4 bg-white/5">
+            <div class="max-w-[1400px] mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+                <div class="text-center md:text-left flex-1 px-4">
+                    <h2 class="text-3xl lg:text-5xl font-extrabold text-white mb-6 leading-tight">Ready to <span class="text-mnGold">Scale</span> Your Business?</h2>
+                    <p class="text-slate-400 text-lg lg:text-xl font-medium max-w-xl text-justify">Get in touch with our experts to discuss how we can drive value for your organization.</p>
+                </div>
+                <div class="flex flex-col items-center md:items-start gap-6 border-l-4 border-mnGold pl-8">
+                    <span class="text-white text-xl lg:text-2xl font-bold tracking-tight">Request for proposal</span>
+                    <a href="RFP.html" class="bg-mnGold hover:bg-white text-mnNavy px-10 py-5 lg:px-12 lg:py-5 rounded-2xl font-extrabold transition-all shadow-lg hover:-translate-y-1 uppercase tracking-widest text-xs lg:text-sm flex items-center gap-3">
+                        Submit RFP <i class="fa-solid fa-paper-plane text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white text-mnNavy py-20 border-t border-gray-100 px-4">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="mb-16">
+                <h2 class="text-3xl lg:text-5xl font-extrabold tracking-tight leading-tight text-center md:text-left px-4">
+                    Empowering <span class="text-mnGold">Growth</span>, Unleashing Potential
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-left items-start mb-16 px-4">
+                <div class="flex flex-col gap-8 items-center md:items-start">
+                    <div class="flex flex-col items-center md:items-start gap-4">
+                        <a href="Home.html">
+                            <img src="mnmconsultancylogo.png" alt="M&N Logo" class="h-16 w-auto">
+                        </a>
+                        <p class="text-slate-600 text-sm font-medium max-w-[280px] text-center md:text-left leading-relaxed">
+                            Driving success through trusted <br>
+                            partnerships, innovative solutions, <br>
+                            & unwavering values which makes <br>
+                            <strong>"Your Journey, Our Purpose"</strong>
+                        </p>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-facebook-f text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-linkedin-in text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-x-twitter text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-instagram text-lg"></i></a>
+                        <a href="https://www.youtube.com/@BurraqPartners" target="_blank" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-youtube text-lg"></i></a>
+                    </div>
+                </div>
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold mb-8 text-mnNavy uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-4 text-slate-600 text-sm lg:text-base font-medium">
+                        <li><a href="Home.html" class="hover:text-mnGold">Home</a></li>
+                        <li><a href="About.html" class="hover:text-mnGold">About Us</a></li>
+                        <li><a href="Partners.html" class="hover:text-mnGold">Partners</a></li>
+                        <li><a href="Blogs.html" class="hover:text-mnGold">Blog</a></li>
+                        <li><a href="Services.html" class="hover:text-mnGold">Services</a></li>
+                        <li><a href="Careers.html" class="hover:text-mnGold">Careers</a></li>
+                        <li><a href="Contact.html" class="hover:text-mnGold">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold mb-8 text-mnNavy uppercase tracking-wider">Services</h4>
+                    <ul class="space-y-4 text-slate-600 text-sm lg:text-base font-medium">
+                        <li><a href="Services.html?service=deals" class="hover:text-mnGold">Deals Advisory</a></li>
+                        <li><a href="Services.html?service=business" class="hover:text-mnGold">Business Advisory</a></li>
+                        <li><a href="Services.html?service=tech" class="hover:text-mnGold">Technology Advisory</a></li>
+                        <li><a href="Services.html?service=tax" class="hover:text-mnGold">Tax Advisory</a></li>
+                        <li><a href="Services.html?service=corporate" class="hover:text-mnGold">Corporate Services</a></li>
+                        <li><a href="Services.html?service=hr" class="hover:text-mnGold">HR Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold mb-8 text-mnNavy uppercase tracking-wider">Contact Info</h4>
+                    <ul class="space-y-5 text-slate-600 text-sm lg:text-base font-medium">
+                        <li class="flex items-start justify-center md:justify-start gap-4 hover:text-mnGold transition-colors">
+                            <i class="fa-solid fa-envelope mt-1 text-mnGold text-lg"></i>
+                            <span>info@mnconsultancy.com</span>
+                        </li>
+                        <li class="flex items-start justify-center md:justify-start gap-4 hover:text-mnGold transition-colors">
+                            <i class="fa-solid fa-phone mt-1 text-mnGold text-lg"></i>
+                            <span>+966 11 248 0261</span>
+                        </li>
+                        <li class="flex items-start justify-center md:justify-start gap-4 hover:text-mnGold transition-colors text-justify">
+                            <i class="fa-solid fa-location-dot mt-1 text-mnGold text-lg"></i>
+                            <span>Office No. 2150, Bldg. 2004,<br>Rd 1526, Block 115,<br>Al Hidd , Manama Bahrain</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-10 border-t border-gray-100 text-center text-slate-400 text-xs lg:text-sm font-medium">
+                <p>&copy; 2026 M&N Consultancy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/966535287164" target="_blank" class="whatsapp-fixed">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+    <div class="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <i class="fa-solid fa-arrow-up text-xl"></i>
+    </div>
+
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'ar,en',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+        function changeLang(lang) {
+            const select = document.querySelector('select.goog-te-combo');
+            if (select) {
+                select.value = lang;
+                select.dispatchEvent(new Event('change'));
+                document.getElementById('en-btn').classList.toggle('active', lang === 'en');
+                document.getElementById('ar-btn').classList.toggle('active', lang === 'ar');
+            }
+        }
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const isHidden = menu.style.display === 'none' || menu.style.display === '';
+            menu.style.display = isHidden ? 'flex' : 'none';
+            document.body.style.overflow = isHidden ? 'hidden' : 'auto';
+        }
+        const subServices = {
+            deals: ["Corporate Finance", "Deal Advisory", "Valuations & Market Research", "Restructuring", "Project Infrastructure", "Real Estate Advisory", "IPO & Capital Markets"],
+            business: ["Risk Advisory", "Internal Audit", "Policy & Procedure", "Standard Operating Procedure", "Outsource Staff", "IFRS Standards", "Actuarial Valuation"],
+            tech: ["IT Consulting", "IT Risk & Assurance", "Enterprise Software Solutions", "Digital Transformation", "Business Process Automation", "Infrastructure & Cybersecurity"],
+            tax: ["Tax Planning", "Tax Compliance", "Transaction Tax", "Family Business & Zakat", "Indirect Tax (VAT)", "Tax Technology", "Tax Dispute Resolution"],
+            corporate: ["Market Entry Strategy", "Entity Formation & Licensing", "Corporate Governance", "Corporate Secretarial", "Agreements Advisory", "Liquidation"],
+            hr: ["Labor Law Compliance", "Talent Secondment", "Performance Management", "Recruitment Strategy", "Payroll Administration", "Workforce Restructuring"],
+            other: ["General Inquiry", "Partnership Inquiry", "Media Inquiry"]
+        };
+        function updateSubServices() {
+            const main = document.getElementById('mainService').value;
+            const sub = document.getElementById('subService');
+            sub.innerHTML = '<option value="">Select Area</option>';
+            if (main && subServices[main]) {
+                subServices[main].forEach(item => {
+                    const opt = document.createElement('option');
+                    opt.value = item;
+                    opt.textContent = item;
+                    sub.appendChild(opt);
+                });
+            }
+        }
+        const mapLocations = {
+            saudi: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.97232252116!2d46.7562853!3d24.8135248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f01f81d1134a7%3A0x63346e200888998a!2sQurtabah%20Square!5e0!3m2!1sen!2ssa!4v1708855000000!5m2!1sen!2ssa",
+            bahrain: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.89674511211!2d50.5848523!3d26.2323!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e49a8d9a21b339b%3A0xc3f608933b93478e!2sManama%2C%20Bahrain!5e0!3m2!1sen!2sbh!4v1708855000001!5m2!1sen!2sbh",
+            uk: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.5404230551284!2d-0.0215174!3d51.5048437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487602b9f36f2359%3A0x1d7c49e7b2432e9!2s1%20Canada%20Square%2C%20Canary%20Wharf%2C%20London%20E14%205AB!5e0!3m2!1sen!2suk!4v1708855000002!5m2!1sen!2suk",
+            canada: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2895.045648831911!2d-80.5752!3d43.46!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882bf40055555555%3A0x5555555555555555!2s865%20Laurelwood%20Dr%2C%20Waterloo%2C%20ON%20N2V%202V1!5e0!3m2!1sen!2sca!4v1708855000003!5m2!1sen!2sca"
+        };
+        function updateMap(loc) {
+            document.getElementById('officeMap').src = mapLocations[loc];
+            document.querySelectorAll('.office-card').forEach(card => card.classList.remove('active'));
+            document.getElementById('card-' + loc).classList.add('active');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

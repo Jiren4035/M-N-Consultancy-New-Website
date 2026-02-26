@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Request for Proposal - M&N Consultancy</title>
+    <link rel="icon" type="image/png" href="mnmconsultancylogo.png">
+    <link rel="apple-touch-icon" href="mnmconsultancylogo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mnGold: '#f2b827',
+                        mnNavy: '#242a30',
+                        mnDark: '#1a1d2e',
+                        softGray: '#F4F5F7',
+                        offWhite: '#FAFAFA',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; color: #1a1d2e; top: 0 !important; position: static !important; width: 100%; overflow-x: hidden; }
+        .goog-te-banner-frame.skiptranslate, .goog-te-banner-frame, #goog-gt-tt, .goog-te-balloon-frame, .goog-te-banner, .goog-te-menu-frame, iframe.goog-te-menu-frame { display: none !important; visibility: hidden !important; height: 0 !important; width: 0 !important; opacity: 0 !important; }
+        body { top: 0px !important; }
+        .skiptranslate:not(.lang-toggle) { display: none !important; }
+        #google_translate_element { display: none !important; }
+        .nav-link { position: relative; transition: color 0.3s ease; display: inline-flex; align-items: center; padding-bottom: 4px; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 3px; bottom: 0; left: 0; background-color: #f2b827; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .nav-link.active-link::after { width: 100%; }
+        .dropdown:hover .dropdown-menu { display: block; opacity: 1; visibility: visible; }
+        .dropdown-menu { display: none; opacity: 0; visibility: hidden; position: absolute; left: 50%; transform: translateX(-50%); width: auto; min-width: 1050px; background: white; box-shadow: 0 40px 100px rgba(0,0,0,0.12); border-radius: 0 0 3rem 3rem; padding: 3rem; z-index: 1000; top: 100%; border: 1px solid #f1f1f1; }
+        .mega-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; align-items: start; }
+        .mega-column { display: flex; flex-direction: column; }
+        .mega-section { margin-bottom: 2rem; }
+        .mega-section:last-child { margin-bottom: 0; }
+        .mega-section h4 { font-size: 0.95rem; font-weight: 800; color: #242a30; margin-bottom: 0.7rem; border-left: 4px solid #f2b827; padding-left: 12px; text-transform: uppercase; letter-spacing: 0.5px; line-height: 1.2; }
+        .mega-link { display: block; font-size: 0.8rem; color: #64748b; padding: 4px 0; font-weight: 600; transition: all 0.2s ease; text-decoration: none; line-height: 1.3; }
+        .mega-link:hover { color: #f2b827; padding-left: 6px; }
+        .btn-primary { background-color: #242a30; color: white; transition: all 0.3s ease; }
+        .btn-primary:hover { background-color: #f2b827; color: #242a30; box-shadow: 0 10px 20px rgba(242, 184, 39, 0.25); }
+        .rfp-input { width: 100%; padding: 1.25rem 1.5rem; background: #1a1d2e; border: 1px solid #334155; border-radius: 1.5rem; transition: all 0.3s ease; outline: none; font-weight: 500; color: white; }
+        .rfp-input:focus { border-color: #f2b827; background: #242a30; box-shadow: 0 0 0 4px rgba(242, 184, 39, 0.1); }
+        .service-group-card { border: 1px solid #334155; border-radius: 2rem; padding: 2rem; background: #1a1d2e; transition: all 0.3s ease; }
+        .service-group-card:hover { border-color: #f2b827; box-shadow: 0 10px 30px rgba(0,0,0,0.3); background: #242a30; }
+        .checkbox-custom { accent-color: #f2b827; width: 18px; height: 18px; cursor: pointer; }
+        .whatsapp-fixed { position: fixed; bottom: 30px; left: 30px; background-color: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 1000; box-shadow: 0 10px 20px rgba(0,0,0,0.1); transition: all 0.3s ease; }
+        .whatsapp-fixed:hover { transform: scale(1.1); }
+        .scroll-top { position: fixed; bottom: 30px; right: 30px; background-color: #f2b827; color: #242a30; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 1000; box-shadow: 0 10px 20px rgba(0,0,0,0.1); transition: all 0.3s ease; cursor: pointer; }
+        .scroll-top:hover { transform: translateY(-5px); }
+        .lang-toggle { display: flex; align-items: center; background: #f4f5f7; padding: 4px; border-radius: 12px; gap: 6px; }
+        .lang-option { padding: 8px 16px; border-radius: 9px; font-size: 14px; font-weight: 800; cursor: pointer; transition: all 0.3s ease; color: #242a30; }
+        .lang-option.active { background: #f2b827; color: #242a30; }
+        #mobile-menu { display: none; position: fixed; inset: 0; background: white; z-index: 200; flex-direction: column; overflow-y: auto; }
+    </style>
+</head>
+<body class="antialiased">
+    <div id="google_translate_element"></div>
+    <nav class="w-full z-[100] bg-white border-b border-gray-100 sticky top-0 shadow-sm transition-all duration-300">
+        <div class="max-w-[1600px] mx-auto px-6 lg:px-12 h-24 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="Home.html">
+                    <img src="mnmconsultancylogo.png" alt="M&N Consultancy" class="h-14 w-auto">
+                </a>
+            </div>
+            <div class="hidden xl:flex items-center space-x-10 text-[14px] font-bold uppercase tracking-wider text-slate-700 h-full">
+                <div class="h-full flex items-center"><a href="Home.html" class="nav-link hover:text-mnGold">Home</a></div>
+                <div class="h-full flex items-center"><a href="About.html" class="nav-link hover:text-mnGold">About Us</a></div>
+                <div class="h-full flex items-center"><a href="Partners.html" class="nav-link hover:text-mnGold">Partners</a></div>
+                <div class="h-full flex items-center"><a href="Blogs.html" class="nav-link hover:text-mnGold">Blog</a></div>
+                <div class="relative dropdown h-full flex items-center">
+                    <a href="Services.html" class="nav-link hover:text-mnGold flex items-center gap-2 cursor-pointer">
+                        Services <i class="fa-solid fa-chevron-down text-[12px]"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="mega-grid">
+                            <div class="mega-column">
+                                <div class="mega-section">
+                                    <h4>Deals Advisory</h4>
+                                    <a href="Services.html?service=deals&block=corporate-finance" class="mega-link">Corporate Finance</a>
+                                    <a href="Services.html?service=deals&block=deal-advisory" class="mega-link">Deal Advisory</a>
+                                    <a href="Services.html?service=deals&block=valuations" class="mega-link">Valuations & Market Research</a>
+                                    <a href="Services.html?service=deals&block=restructuring" class="mega-link">Restructuring</a>
+                                    <a href="Services.html?service=deals&block=project-infrastructure" class="mega-link">Project Infrastructure</a>
+                                    <a href="Services.html?service=deals&block=real-estate" class="mega-link">Real Estate Advisory</a>
+                                    <a href="Services.html?service=deals&block=ipo" class="mega-link">IPO & Capital Markets</a>
+                                </div>
+                                <div class="mega-section">
+                                    <h4>Technology Advisory</h4>
+                                    <a href="Services.html?service=tech&block=it-consulting" class="mega-link">IT Consulting</a>
+                                    <a href="Services.html?service=tech&block=it-risk" class="mega-link">IT Risk & Assurance</a>
+                                    <a href="Services.html?service=tech&block=enterprise-software" class="mega-link">Enterprise Software Solutions</a>
+                                    <a href="Services.html?service=tech&block=digital-transformation" class="mega-link">Digital Transformation</a>
+                                    <a href="Services.html?service=tech&block=automation" class="mega-link">Business Process Automation</a>
+                                    <a href="Services.html?service=tech&block=cybersecurity" class="mega-link">Infrastructure & Cybersecurity</a>
+                                </div>
+                            </div>
+                            <div class="mega-column">
+                                <div class="mega-section">
+                                    <h4>Business Advisory</h4>
+                                    <a href="Services.html?service=business&block=risk-advisory" class="mega-link">Risk Advisory</a>
+                                    <a href="Services.html?service=business&block=internal-audit" class="mega-link">Internal Audit</a>
+                                    <a href="Services.html?service=business&block=policy-procedure" class="mega-link">Policy & Procedure</a>
+                                    <a href="Services.html?service=business&block=sop" class="mega-link">Standard Operating Procedure</a>
+                                    <a href="Services.html?service=business&block=outsource-staff" class="mega-link">Outsource Staff</a>
+                                    <a href="Services.html?service=business&block=ifrs" class="mega-link">IFRS Standards</a>
+                                    <a href="Services.html?service=business&block=actuarial" class="mega-link">Actuarial Valuation</a>
+                                </div>
+                                <div class="mega-section">
+                                    <h4>Corporate Services</h4>
+                                    <a href="Services.html?service=corporate&block=market-entry" class="mega-link">Market Entry Strategy</a>
+                                    <a href="Services.html?service=corporate&block=entity-formation" class="mega-link">Entity Formation & Licensing</a>
+                                    <a href="Services.html?service=corporate&block=governance" class="mega-link">Corporate Governance</a>
+                                    <a href="Services.html?service=corporate&block=secretarial" class="mega-link">Corporate Secretarial</a>
+                                    <a href="Services.html?service=corporate&block=agreements" class="mega-link">Agreements Advisory</a>
+                                    <a href="Services.html?service=corporate&block=liquidation" class="mega-link">Liquidation</a>
+                                </div>
+                            </div>
+                            <div class="mega-column">
+                                <div class="mega-section">
+                                    <h4>Tax, Zakat & Legal Services</h4>
+                                    <a href="Services.html?service=tax&block=tax-planning" class="mega-link">Tax Planning</a>
+                                    <a href="Services.html?service=tax&block=tax-compliance" class="mega-link">Tax Compliance</a>
+                                    <a href="Services.html?service=tax&block=transaction-tax" class="mega-link">Transaction Tax</a>
+                                    <a href="Services.html?service=tax&block=family-business" class="mega-link">Family Business & Zakat</a>
+                                    <a href="Services.html?service=tax&block=indirect-tax" class="mega-link">Indirect Tax (VAT)</a>
+                                    <a href="Services.html?service=tax&block=tax-tech" class="mega-link">Tax Technology</a>
+                                    <a href="Services.html?service=tax&block=dispute-resolution" class="mega-link">Tax Dispute Resolution</a>
+                                </div>
+                                <div class="mega-section">
+                                    <h4>HR Consulting & Secondment</h4>
+                                    <a href="Services.html?service=hr&block=hr-policy" class="mega-link">Labor Law Compliance</a>
+                                    <a href="Services.html?service=hr&block=talent-secondment" class="mega-link">Talent Secondment</a>
+                                    <a href="Services.html?service=hr&block=perf-mgmt" class="mega-link">Performance Management</a>
+                                    <a href="Services.html?service=hr&block=recruitment" class="mega-link">Recruitment Strategy</a>
+                                    <a href="Services.html?service=hr&block=payroll" class="mega-link">Payroll Administration</a>
+                                    <a href="Services.html?service=hr&block=restructuring" class="mega-link">Workforce Restructuring</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-full flex items-center"><a href="Careers.html" class="nav-link hover:text-mnGold">Careers</a></div>
+                <div class="h-full flex items-center"><a href="Contact.html" class="nav-link hover:text-mnGold">Contact Us</a></div>
+            </div>
+            <div class="flex items-center gap-4 lg:gap-6">
+                <div class="lang-toggle notranslate">
+                    <div id="en-btn" class="lang-option active" onclick="changeLang('en')">EN</div>
+                    <div id="ar-btn" class="lang-option" onclick="changeLang('ar')">AR</div>
+                </div>
+                <a href="RFP.html" class="btn-primary group hidden sm:flex items-center gap-3 px-8 py-4 rounded-2xl font-bold text-[13px] uppercase tracking-widest shadow-lg">
+                    SUBMIT RFP
+                    <i class="fa-solid fa-file-signature group-hover:scale-110 transition-transform text-white text-sm"></i>
+                </a>
+                <button class="xl:hidden text-mnNavy text-2xl p-2" id="mobile-toggle" onclick="toggleMobileMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[200] hidden flex-col overflow-y-auto">
+        <div class="h-24 px-6 flex justify-between items-center border-b border-gray-100">
+            <img src="mnmconsultancylogo.png" alt="M&N" class="h-10">
+            <button class="text-3xl text-mnNavy p-2" onclick="toggleMobileMenu()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="p-8 flex flex-col gap-6 font-bold text-lg text-mnNavy uppercase tracking-widest">
+            <a href="Home.html" onclick="toggleMobileMenu()">Home</a>
+            <a href="About.html" onclick="toggleMobileMenu()">About Us</a>
+            <a href="Partners.html" onclick="toggleMobileMenu()">Partners</a>
+            <a href="Blogs.html" onclick="toggleMobileMenu()">Blog</a>
+            <a href="Services.html" onclick="toggleMobileMenu()">Services</a>
+            <a href="Careers.html" onclick="toggleMobileMenu()">Careers</a>
+            <a href="Contact.html" onclick="toggleMobileMenu()">Contact Us</a>
+            <a href="RFP.html" class="bg-mnNavy text-white py-5 text-center rounded-2xl mt-4">Submit RFP</a>
+        </div>
+    </div>
+
+    <main class="bg-mnDark text-white">
+        <section class="relative h-[450px] flex flex-col justify-center items-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=1600" alt="RFP Hero" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-mnDark/85 backdrop-blur-sm"></div>
+            </div>
+            <div class="relative z-10 max-w-[1400px] mx-auto px-6 lg:px-12 text-center w-full">
+                <div class="max-w-5xl mx-auto">
+                    <h1 class="text-5xl lg:text-7xl font-[800] text-white mb-6 leading-tight tracking-tight">
+                        Request for <span class="text-mnGold">Proposal</span>
+                    </h1>
+                    <div class="w-20 h-1.5 bg-mnGold mx-auto mb-8 rounded-full"></div>
+                    <p class="text-xl text-slate-300 max-w-3xl mx-auto font-medium leading-relaxed">
+                        Partner with M&N Consultancy to unlock strategic opportunities and drive impactful progress.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 px-4">
+            <div class="max-w-[1200px] mx-auto">
+                <form action="https://formspree.io/f/mvzbrpkj" method="POST" enctype="multipart/form-data" class="space-y-16">
+                    <div class="bg-mnNavy rounded-[2.5rem] p-10 lg:p-16 shadow-2xl border border-white/5">
+                        <h2 class="text-3xl font-extrabold text-white mb-10 flex items-center gap-4">
+                            <span class="w-10 h-10 rounded-full bg-mnGold text-mnNavy flex items-center justify-center text-sm">1</span>
+                            Contact Information
+                        </h2>
+                        <div class="grid md:grid-cols-2 gap-8 text-left">
+                            <div class="md:col-span-2 grid md:grid-cols-2 gap-8">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Full Name</label>
+                                    <input type="text" name="full_name" required placeholder="Your Name" class="rfp-input">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Company Email</label>
+                                    <input type="email" name="email" required placeholder="email@company.com" class="rfp-input">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Phone Number</label>
+                                <input type="tel" name="phone" placeholder="+966 --- --- ---" class="rfp-input">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Country of Operation</label>
+                                <input type="text" name="country" placeholder="e.g. Saudi Arabia" class="rfp-input">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Organization Name</label>
+                                <input type="text" name="organization" placeholder="Company Name" class="rfp-input">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Organization Designation</label>
+                                <input type="text" name="designation" placeholder="Job Title (e.g. CEO, Director)" class="rfp-input">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-mnNavy rounded-[2.5rem] p-10 lg:p-16 shadow-2xl border border-white/5">
+                        <h2 class="text-3xl font-extrabold text-white mb-10 flex items-center gap-4">
+                            <span class="w-10 h-10 rounded-full bg-mnGold text-mnNavy flex items-center justify-center text-sm">2</span>
+                            Select Required Services
+                        </h2>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+                            <div class="service-group-card">
+                                <h3 class="text-xl font-bold text-mnGold mb-6 border-b pb-4 border-white/5">Deals Advisory</h3>
+                                <div class="space-y-3">
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Corporate Finance" class="checkbox-custom"> Corporate Finance</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Deal Advisory" class="checkbox-custom"> Deal Advisory</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Valuations & Market Research" class="checkbox-custom"> Valuations & Market Research</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Restructuring" class="checkbox-custom"> Restructuring</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Project Infrastructure" class="checkbox-custom"> Project Infrastructure</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Real Estate Advisory" class="checkbox-custom"> Real Estate Advisory</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="IPO & Capital Markets" class="checkbox-custom"> IPO & Capital Markets</label>
+                                </div>
+                            </div>
+                            <div class="service-group-card">
+                                <h3 class="text-xl font-bold text-mnGold mb-6 border-b pb-4 border-white/5">Business Advisory</h3>
+                                <div class="space-y-3">
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Risk Advisory" class="checkbox-custom"> Risk Advisory</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Internal Audit" class="checkbox-custom"> Internal Audit</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Policy & Procedure" class="checkbox-custom"> Policy & Procedure</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Standard Operating Procedure" class="checkbox-custom"> Standard Operating Procedure</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Outsource Staff" class="checkbox-custom"> Outsource Staff</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="IFRS Standards" class="checkbox-custom"> IFRS Standards</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Actuarial Valuation" class="checkbox-custom"> Actuarial Valuation</label>
+                                </div>
+                            </div>
+                            <div class="service-group-card">
+                                <h3 class="text-xl font-bold text-mnGold mb-6 border-b pb-4 border-white/5">Technology Advisory</h3>
+                                <div class="space-y-3">
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="IT Consulting" class="checkbox-custom"> IT Consulting</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="IT Risk & Assurance" class="checkbox-custom"> IT Risk & Assurance</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Enterprise Software Solutions" class="checkbox-custom"> Enterprise Software Solutions</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Digital Transformation" class="checkbox-custom"> Digital Transformation</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Business Process Automation" class="checkbox-custom"> Business Process Automation</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Infrastructure & Cybersecurity" class="checkbox-custom"> Infrastructure & Cybersecurity</label>
+                                </div>
+                            </div>
+                            <div class="service-group-card">
+                                <h3 class="text-xl font-bold text-mnGold mb-6 border-b pb-4 border-white/5">Corporate Services</h3>
+                                <div class="space-y-3">
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Market Entry Strategy" class="checkbox-custom"> Market Entry Strategy</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Entity Formation & Licensing" class="checkbox-custom"> Entity Formation & Licensing</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Corporate Governance" class="checkbox-custom"> Corporate Governance</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Corporate Secretarial" class="checkbox-custom"> Corporate Secretarial</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Agreements Advisory" class="checkbox-custom"> Agreements Advisory</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Liquidation" class="checkbox-custom"> Liquidation</label>
+                                </div>
+                            </div>
+                            <div class="service-group-card">
+                                <h3 class="text-xl font-bold text-mnGold mb-6 border-b pb-4 border-white/5">Tax & Legal</h3>
+                                <div class="space-y-3">
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Tax Planning" class="checkbox-custom"> Tax Planning</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Tax Compliance" class="checkbox-custom"> Tax Compliance</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Transaction Tax" class="checkbox-custom"> Transaction Tax</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Family Business & Zakat" class="checkbox-custom"> Family Business & Zakat</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Indirect Tax (VAT)" class="checkbox-custom"> Indirect Tax (VAT)</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Tax Technology" class="checkbox-custom"> Tax Technology</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Tax Dispute Resolution" class="checkbox-custom"> Tax Dispute Resolution</label>
+                                </div>
+                            </div>
+                            <div class="service-group-card">
+                                <h3 class="text-xl font-bold text-mnGold mb-6 border-b pb-4 border-white/5">HR Consulting</h3>
+                                <div class="space-y-3">
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Labor Law Compliance" class="checkbox-custom"> Labor Law Compliance</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Talent Secondment" class="checkbox-custom"> Talent Secondment</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Performance Management" class="checkbox-custom"> Performance Management</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Recruitment Strategy" class="checkbox-custom"> Recruitment Strategy</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Payroll Administration" class="checkbox-custom"> Payroll Administration</label>
+                                    <label class="flex items-center gap-3 text-sm text-slate-300 cursor-pointer hover:text-mnGold transition-colors"><input type="checkbox" name="service[]" value="Workforce Restructuring" class="checkbox-custom"> Workforce Restructuring</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-mnNavy rounded-[2.5rem] p-10 lg:p-16 shadow-2xl border border-white/5">
+                        <h2 class="text-3xl font-extrabold text-white mb-10 flex items-center gap-4">
+                            <span class="w-10 h-10 rounded-full bg-mnGold text-mnNavy flex items-center justify-center text-sm">3</span>
+                            Additional Details & Documents
+                        </h2>
+                        <div class="space-y-8 text-left">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Brief Project Description</label>
+                                <textarea name="description" rows="5" placeholder="Tell us more about your specific needs..." class="rfp-input resize-none"></textarea>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3 ml-1">Upload Supporting Documents (Optional)</label>
+                                <div class="border-2 border-dashed border-white/10 rounded-[1.5rem] p-10 text-center bg-mnDark hover:bg-mnNavy hover:border-mnGold transition-all cursor-pointer group relative">
+                                    <i class="fa-solid fa-cloud-arrow-up text-4xl text-slate-500 group-hover:text-mnGold mb-4"></i>
+                                    <p class="text-sm text-slate-400">Click to browse your files</p>
+                                    <p class="text-[10px] text-slate-500 mt-2 uppercase tracking-widest">Max file size: 1 GB (PDF, DOCX, XLSX)</p>
+                                    <input type="file" name="attachment" class="absolute inset-0 opacity-0 cursor-pointer">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-center pb-12">
+                        <button type="submit" class="bg-mnGold text-mnNavy px-16 py-6 rounded-2xl font-extrabold uppercase tracking-widest text-sm shadow-2xl flex items-center gap-4 hover:bg-white transition-all group">
+                            Submit RFP
+                            <i class="fa-solid fa-paper-plane group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white text-mnNavy py-20 border-t border-gray-100 px-4">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="mb-16 text-center md:text-left">
+                <h2 class="text-3xl lg:text-5xl font-extrabold tracking-tight leading-tight px-4">
+                    Empowering <span class="text-mnGold">Growth</span>, Unleashing Potential
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-left items-start mb-16 px-4">
+                <div class="flex flex-col gap-8 items-center md:items-start">
+                    <div class="flex flex-col items-center md:items-start gap-4">
+                        <a href="Home.html">
+                            <img src="mnmconsultancylogo.png" alt="M&N Logo" class="h-16 w-auto">
+                        </a>
+                        <p class="text-slate-600 text-sm font-medium max-w-[280px] text-center md:text-left leading-relaxed">
+                            Driving success through trusted <br>
+                            partnerships, innovative solutions, <br>
+                            & unwavering values which makes <br>
+                            <strong>"Your Journey, Our Purpose"</strong>
+                        </p>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-facebook-f text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-linkedin-in text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-x-twitter text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-instagram text-lg"></i></a>
+                        <a href="https://www.youtube.com/@BurraqPartners" target="_blank" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full border border-mnNavy/20 flex items-center justify-center hover:bg-mnGold hover:border-mnGold transition-all"><i class="fa-brands fa-youtube text-lg"></i></a>
+                    </div>
+                </div>
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold mb-8 text-mnNavy uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-4 text-slate-600 text-sm lg:text-base font-medium">
+                        <li><a href="Home.html" class="footer-link">Home</a></li>
+                        <li><a href="About.html" class="footer-link">About Us</a></li>
+                        <li><a href="Partners.html" class="footer-link">Partners</a></li>
+                        <li><a href="Blogs.html" class="footer-link">Blog</a></li>
+                        <li><a href="Services.html" class="footer-link">Services</a></li>
+                        <li><a href="Careers.html" class="footer-link">Careers</a></li>
+                        <li><a href="Contact.html" class="footer-link">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold mb-8 text-mnNavy uppercase tracking-wider">Services</h4>
+                    <ul class="space-y-4 text-slate-600 text-sm lg:text-base font-medium">
+                        <li><a href="Services.html?service=deals" class="footer-link">Deals Advisory</a></li>
+                        <li><a href="Services.html?service=business" class="footer-link">Business Advisory</a></li>
+                        <li><a href="Services.html?service=tech" class="footer-link">Technology Advisory</a></li>
+                        <li><a href="Services.html?service=tax" class="footer-link">Tax Advisory</a></li>
+                        <li><a href="Services.html?service=corporate" class="footer-link">Corporate Services</a></li>
+                        <li><a href="Services.html?service=hr" class="footer-link">HR Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold mb-8 text-mnNavy uppercase tracking-wider">Contact Info</h4>
+                    <ul class="space-y-5 text-slate-600 text-sm lg:text-base font-medium">
+                        <li class="flex items-start justify-center md:justify-start gap-4 hover:text-mnGold transition-colors">
+                            <i class="fa-solid fa-envelope mt-1 text-mnGold text-lg"></i>
+                            <span>info@mnconsultancy.com</span>
+                        </li>
+                        <li class="flex items-start justify-center md:justify-start gap-4 hover:text-mnGold transition-colors">
+                            <i class="fa-solid fa-phone mt-1 text-mnGold text-lg"></i>
+                            <span>+966 11 248 0261</span>
+                        </li>
+                        <li class="flex items-start justify-center md:justify-start gap-4 hover:text-mnGold transition-colors text-justify">
+                            <i class="fa-solid fa-location-dot mt-1 text-mnGold text-lg"></i>
+                            <span>Office No. 2150, Bldg. 2004,<br>
+                                  Rd 1526, Block 115,<br>
+                                  Al Hidd , Manama Bahrain
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-10 border-t border-gray-100 text-center text-slate-400 text-xs lg:text-sm font-medium">
+                <p>&copy; 2026 M&N Consultancy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/966535287164" target="_blank" class="whatsapp-fixed">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+    <div class="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <i class="fa-solid fa-arrow-up text-xl"></i>
+    </div>
+
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'ar,en',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+        function changeLang(lang) {
+            const select = document.querySelector('select.goog-te-combo');
+            if (select) {
+                select.value = lang;
+                select.dispatchEvent(new Event('change'));
+                document.getElementById('en-btn').classList.toggle('active', lang === 'en');
+                document.getElementById('ar-btn').classList.toggle('active', lang === 'ar');
+            }
+        }
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const isHidden = menu.style.display === 'none' || menu.style.display === '';
+            menu.style.display = isHidden ? 'flex' : 'none';
+            document.body.style.overflow = isHidden ? 'hidden' : 'auto';
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
